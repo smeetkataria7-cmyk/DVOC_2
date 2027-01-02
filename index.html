@@ -297,6 +297,20 @@ section{padding:88px 32px;}
 .point-content h4{font-size:15.5px;font-weight:700;color:var(--text);margin-bottom:4px;}
 .point-content p{font-size:13.5px;color:var(--text-muted);line-height:1.65;}
 
+/* PLACEMENTS */
+.placements-section{background:#fff;}
+.placements-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:48px;}
+.placement-card{background:#fff;border-radius:var(--radius);padding:24px 16px;box-shadow:var(--shadow);transition:all 0.3s;border:1px solid var(--border);text-align:center;}
+.placement-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--orange);}
+.placement-avatar{width:80px;height:80px;border-radius:50%;margin:0 auto 14px;overflow:hidden;border:3px solid var(--orange);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--orange),var(--orange-dark));position:relative;}
+.placement-avatar img{width:100%;height:100%;object-fit:cover;object-position:center top;}
+.placement-avatar.no-img::after{content:attr(data-initials);font-size:24px;font-weight:800;color:#fff;font-family:'Poppins',sans-serif;}
+.placement-card h4{font-family:'Poppins',sans-serif;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.placement-role{font-size:12px;color:var(--orange);font-weight:600;margin-bottom:2px;}
+.placement-company{font-size:12px;color:var(--text-muted);}
+@media(max-width:1024px){.placements-grid{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:600px){.placements-grid{grid-template-columns:repeat(2,1fr);gap:12px;}.placement-avatar{width:64px;height:64px;}.placement-card{padding:16px 10px;}.placement-card h4{font-size:13px;}}
+
 /* TESTI */
 .testi-section{background:var(--orange-pale);}
 .testi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px;}
@@ -982,6 +996,127 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+
+<!-- PLACEMENT HIGHLIGHTS -->
+<section class="placements-section" id="placements">
+  <div class="section-inner">
+    <div class="section-center">
+      <div class="section-label">Placement Highlights</div>
+      <div class="section-title">Students <span>Success Stories</span></div>
+      <p style="max-width:640px;margin:0 auto 32px;color:#555;font-size:15px;">Our students speak through their achievements — turning learning into real-world success.</p>
+    </div>
+    <div class="placements-grid">
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="SK"><img src="placements/siddhanth-khatwani.webp" alt="Siddhanth Khatwani" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Siddhanth Khatwani</h4>
+        <p class="placement-role">Assistant Manager</p>
+        <p class="placement-company">Kotak</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="HP"><img src="placements/hiral-purani.webp" alt="Hiral Purani" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Hiral Purani</h4>
+        <p class="placement-role">Trainee Associate</p>
+        <p class="placement-company">TCS</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="HR"><img src="placements/hindavi-rane.webp" alt="Hindavi Rane" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Hindavi Rane</h4>
+        <p class="placement-role">MIS Executive</p>
+        <p class="placement-company">Tata AIA Life Insurance</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="TA"><img src="placements/titiksha-aarekar.webp" alt="Titiksha Aarekar" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Titiksha Aarekar</h4>
+        <p class="placement-role">MIS Executive</p>
+        <p class="placement-company">HDFC Bank</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="KR"><img src="placements/kedar-rankhambe.webp" alt="Kedar Rankhambe" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Kedar Rankhambe</h4>
+        <p class="placement-role">Trainee Developer</p>
+        <p class="placement-company">Infomatics</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="MA"><img src="placements/maaz-ansari.webp" alt="Maaz Ansari" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Maaz Ansari</h4>
+        <p class="placement-role">Operations Exec</p>
+        <p class="placement-company">3i Infotech</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="TJ"><img src="placements/tejal-jadhav.webp" alt="Tejal Jadhav" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Tejal Jadhav</h4>
+        <p class="placement-role">Digital Marketing Exec</p>
+        <p class="placement-company">Tibro</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="TF"><img src="placements/tiya-fonseca.webp" alt="Tiya Fonseca" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Tiya Fonseca</h4>
+        <p class="placement-role">Web Developer</p>
+        <p class="placement-company">LevelEdge Technologies</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="YG"><img src="placements/yash-gawde.webp" alt="Yash Gawde" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Yash Gawde</h4>
+        <p class="placement-role">Data Analyst</p>
+        <p class="placement-company">InSync Analytics</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="AS"><img src="placements/arham-shaikh.webp" alt="Arham Shaikh" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Arham Shaikh</h4>
+        <p class="placement-role">Trainee Associate</p>
+        <p class="placement-company">TCS</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="PG"><img src="placements/purva-ghadigaonkar.webp" alt="Purva Ghadigaonkar" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Purva Ghadigaonkar</h4>
+        <p class="placement-role">Data Analyst</p>
+        <p class="placement-company">InSync Analytics</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="AK"><img src="placements/ashwini-kudle.webp" alt="Ashwini Kudle" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Ashwini Kudle</h4>
+        <p class="placement-role">Assistant Manager</p>
+        <p class="placement-company">SBI Life</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="PD"><img src="placements/prachi-desai.webp" alt="Prachi Desai" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Prachi Desai</h4>
+        <p class="placement-role">MIS Executive</p>
+        <p class="placement-company">NSEIT</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="OK"><img src="placements/omkar-kachare.webp" alt="Omkar Kachare" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Omkar Kachare</h4>
+        <p class="placement-role">Software Engineer</p>
+        <p class="placement-company">Vernost</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="YM"><img src="placements/yusuf-mujawar.webp" alt="Yusuf Mujawar" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Yusuf Mujawar</h4>
+        <p class="placement-role">Assistant Manager</p>
+        <p class="placement-company">Kotak</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="RD"><img src="placements/riddhi-darji.webp" alt="Riddhi Darji" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Riddhi Darji</h4>
+        <p class="placement-role">Digital Marketing Exec</p>
+        <p class="placement-company">Infomatics</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="BT"><img src="placements/bhavini-tumma.webp" alt="Bhavini Tumma" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Bhavini Tumma</h4>
+        <p class="placement-role">Trainee Associate</p>
+        <p class="placement-company">TCS</p>
+      </div>
+      <div class="placement-card fade-up">
+        <div class="placement-avatar" data-initials="AS"><img src="placements/aryan-sangelkar.webp" alt="Aryan Sangelkar" onerror="this.style.display='none';this.parentElement.classList.add('no-img')"></div>
+        <h4>Aryan Sangelkar</h4>
+        <p class="placement-role">Database Developer</p>
+        <p class="placement-company">Tata AIG Insurance</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- TESTIMONIALS -->
 <section class="testi-section">
